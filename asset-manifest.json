@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/unboxing-biotech/static/css/main.164da0a1.css",
+    "main.js": "/unboxing-biotech/static/js/main.12ab33dd.js",
+    "index.html": "/unboxing-biotech/index.html",
+    "main.164da0a1.css.map": "/unboxing-biotech/static/css/main.164da0a1.css.map",
+    "main.12ab33dd.js.map": "/unboxing-biotech/static/js/main.12ab33dd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.164da0a1.css",
+    "static/js/main.12ab33dd.js"
+  ]
+}
